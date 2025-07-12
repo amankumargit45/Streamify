@@ -1,9 +1,8 @@
-import express from "express";
-import { protectRoute } from "../middleware/auth.middleware.js";
+import express from "express"
+import { protectRoute } from "../middileware/auth.middileware.js";
 import { getStreamToken } from "../controllers/chat.controller.js";
+const router=express.Router();
 
-const router = express.Router();
-
-router.get("/token", protectRoute, getStreamToken);
+router.get("/token",protectRoute,getStreamToken)
 
 export default router;
