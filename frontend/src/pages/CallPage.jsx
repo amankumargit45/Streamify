@@ -19,6 +19,8 @@ import "@stream-io/video-react-sdk/dist/css/styles.css";
 import toast from "react-hot-toast";
 import PageLoader from "../components/PageLoader";
 
+import LiveCaptionsOverlay from "../components/LiveCaptionsOverlay";
+
 const STREAM_API_KEY = import.meta.env.VITE_STREAM_API_KEY;
 
 const CallPage = () => {
@@ -37,7 +39,7 @@ const CallPage = () => {
 
   useEffect(() => {
     const initCall = async () => {
-      if (!tokenData.token || !authUser || !callId) return;
+      if (!tokenData?.token || !authUser || !callId) return;
 
       try {
         console.log("Initializing Stream video client...");
@@ -77,11 +79,11 @@ const CallPage = () => {
 
   return (
     <div className="h-screen flex flex-col items-center justify-center">
-      <div className="relative">
+      <div className="relative w-full h-full">
         {client && call ? (
           <StreamVideo client={client}>
             <StreamCall call={call}>
-              <CallContent />
+              <CallContent call={call} authUser={authUser} />
             </StreamCall>
           </StreamVideo>
         ) : (
@@ -94,7 +96,7 @@ const CallPage = () => {
   );
 };
 
-const CallContent = () => {
+const CallContent = ({ call, authUser }) => {
   const { useCallCallingState } = useCallStateHooks();
   const callingState = useCallCallingState();
 
@@ -106,6 +108,7 @@ const CallContent = () => {
     <StreamTheme>
       <SpeakerLayout />
       <CallControls />
+      <LiveCaptionsOverlay call={call} authUser={authUser} />
     </StreamTheme>
   );
 };

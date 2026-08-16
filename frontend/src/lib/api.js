@@ -63,3 +63,8 @@ export async function getStreamToken() {
   const response = await axiosInstance.get("/chat/token");
   return response.data;
 }
+
+export async function translateSpeechText(data) {
+  const response = await axiosInstance.post("/ai/translate", data);
+  return response.data;
+}
