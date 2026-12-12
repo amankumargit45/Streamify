@@ -1,55 +1,148 @@
-<h1 align="center">✨ Fullstack Chat & Video Calling App ✨</h1>
+# Streamify – Real-Time Language Exchange Platform
 
-![Demo App](/frontend/public/screenshot-for-readme.png)
+**Streamify** is a real-time language exchange platform that helps people connect, communicate and practise different languages through messaging and video calls.
 
-Highlights:
+Users can create profiles, connect with friends, exchange messages and communicate through video calls with multilingual AI-powered live captions.
 
-- 🌐 Real-time Messaging with Typing Indicators & Reactions
-- 📹 1-on-1 and Group Video Calls with Screen Sharing & Recording
-- 🔐 JWT Authentication & Protected Routes
-- 🌍 Language Exchange Platform with 32 Unique UI Themes
-- ⚡ Tech Stack: React + Express + MongoDB + TailwindCSS + TanStack Query
-- 🧠 Global State Management with Zustand
-- 🚨 Error Handling (Frontend & Backend)
-- 🚀 Free Deployment
-- 🎯 Built with Scalable Technologies like Stream
-- ⏳ And much more!
+## 🚀 Live Demo
 
----
+[Streamify – Live Application](https://streamify-m2bm.onrender.com)
 
-## 🧪 .env Setup
+## 📌 About This Project
 
-### Backend (`/backend`)
+Streamify is a full-stack web application built using React, Node.js, Express and MongoDB. The project is based on an existing open-source reference that I extended and customized.
 
-```
-PORT=5001
-MONGO_URI=your_mongo_uri
-STEAM_API_KEY=your_steam_api_key
-STEAM_API_SECRET=your_steam_api_secret
-JWT_SECRET_KEY=your_jwt_secret
-NODE_ENV=development
-```
+My contributions include:
+- Customized the application and its frontend experience.
+- Implemented and integrated the Friends page and its navigation.
+- Worked on authentication, onboarding and protected application routes.
+- Integrated Groq AI-powered multilingual captions for live video calls.
+- Worked on real-time messaging and video calling integrations.
+- Improved the application flow and resolved frontend integration issues.
+- Deployed the application using Render.
 
-### Frontend (`/frontend`)
+## ✨ Key Features
 
-```
-VITE_STREAM_API_KEY=your_stream_api_key
-```
+- **User Authentication:** Secure signup and login using JWT and bcrypt.js.
+- **User Onboarding:** Create profiles with profile pictures, native language, learning language and bio.
+- **Friends System:** Send and manage friend requests.
+- **Real-Time Chat:** Communicate with friends using Stream Chat.
+- **Video Calling:** Make video calls using Stream Video SDK.
+- **AI-Powered Captions:** Groq AI integration for multilingual captions during live calls.
+- **Notifications:** Stay updated with friend requests and notifications.
+- **Responsive Interface:** User-friendly application interface.
+- **State Management:** Zustand and TanStack Query for managing application state and server data.
 
----
+## 🛠️ Tech Stack
 
-## 🔧 Run the Backend
+**Frontend**
+- React.js
+- Vite
+- Tailwind CSS
+- Zustand
+- TanStack Query
+- React Router
+
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+- bcrypt.js
+
+**Third-Party Integrations**
+- Stream Chat SDK
+- Stream Video SDK
+- Groq API
+
+**Deployment**
+- Render
+- GitHub
+
+## 🧠 Hardest Problem I Solved
+
+One of the challenging parts was integrating real-time video communication with multilingual AI-powered captions. I worked on connecting the communication flow with the Groq API so that captions could support users communicating across different languages.
+
+Another challenge was handling frontend navigation, authentication states and integration between different application components.
+
+## 🔮 Future Improvements
+
+- Improve accessibility and mobile responsiveness.
+- Add more language support.
+- Improve error handling and loading states.
+- Optimize real-time communication performance.
+- Add more personalized language-learning features.
+
+## ⚙️ Installation and Setup
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
 
 ```bash
-cd backend
-npm install
-npm run dev
+git clone https://github.com/amankumargit45/Streamify.git
+cd Streamify
 ```
 
-## 💻 Run the Frontend
+### 2. Install Dependencies
+
+Install the frontend dependencies:
 
 ```bash
 cd frontend
 npm install
+```
+
+Install the backend dependencies in a separate terminal:
+
+```bash
+cd backend
+npm install
+```
+
+### 3. Environment Variables
+
+Create the required `.env` files for the frontend and backend.
+
+Configure the MongoDB connection, JWT secret, Stream API credentials and other required API keys according to the project's environment configuration.
+
+Do not commit `.env` files or expose any private credentials.
+
+### 4. Run the Application
+
+Start the backend:
+
+```bash
+cd backend
 npm run dev
 ```
+
+Start the frontend in another terminal:
+
+```bash
+cd frontend
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## 🤖 AI Tools Used
+
+- **ChatGPT:** Used for understanding technical concepts, debugging assistance and improving documentation.
+- **Groq API:** Integrated for AI-powered multilingual live captions.
+
+*All AI tools and their usage should reflect the tools actually used during development.*
+
+## 👨‍💻 Developer
+
+**Aman Kumar Gupta**
+
+- GitHub: [amankumargit45](https://github.com/amankumargit45)
+- LinkedIn: [Aman Kumar Gupta](https://www.linkedin.com/in/aman-kumar-gupta-0494782aa/)
+
+## 🙏 Acknowledgements
+
+This project was inspired by the open-source Streamify project by [Burak Orkmez](https://github.com/burakorkmez/streamify-video-calls).
+
+I extended and customized the reference project with additional functionality and integrations as part of my learning and development journey.
